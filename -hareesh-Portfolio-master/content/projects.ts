@@ -43,7 +43,7 @@ cover:{
   cover:{
     bg:"#E9F2FC",
     ink:"dark",
-    mark:"TEST IMAGE",
+    mark:"CRANKSHAFT",
     src:"/images/projects/crankshaft-solidworks.png",
     variant:"photo"
   },
