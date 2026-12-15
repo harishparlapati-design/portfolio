@@ -158,4 +158,4 @@ cover:{
       note:"Design study / learning activity. No mould-flow simulation or physical mould trial is claimed."
     }
   },
-];\n
+];
